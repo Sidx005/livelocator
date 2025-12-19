@@ -1,0 +1,18 @@
+Check if the browser supports geollocation
+
+Set options for high accuracy,a 5-second timeout,and no caching
+
+USe watchposition to track the users location continuously.
+
+
+Emit the latitude via a socket with "send-location". Log any errors to the console
+
+Initialize a map cenetered at coordinates (0,0) with a zoom level of 15 using leafley. Add OpenstreetMap tiles to the map
+
+
+Create an empty object markers.
+
+When receiving location data via the socket,extract id, latitude, and longitude, and center the map on the new coordinates.
+
+If a marker with the given id already exists in markers,update its position to the new latitude and longitude. Otherwise,create a new marker at the new coordinates,add it to the map,and store it in the markers object using the id as the key.
+
